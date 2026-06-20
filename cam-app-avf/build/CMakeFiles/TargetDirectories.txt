@@ -1,0 +1,3 @@
+/Users/ankit/AVWS/motherson/cam-app-avf/build/CMakeFiles/cam_app.dir
+/Users/ankit/AVWS/motherson/cam-app-avf/build/CMakeFiles/edit_cache.dir
+/Users/ankit/AVWS/motherson/cam-app-avf/build/CMakeFiles/rebuild_cache.dir

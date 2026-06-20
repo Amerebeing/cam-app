@@ -1,0 +1,83 @@
+
+Task: Real-Time Camera Control & Visualization Application (C++ + GLSL)
+Build a desktop application that captures and displays a live webcam feed while providing real-time camera controls and GPU-accelerated visualization using C++ and GLSL.
+The goal is to evaluate system design, concurrency handling, rendering architecture, and performance awareness in a real-time application.
+Technical Requirements
+Use C++ as the primary language.
+Use OpenGL with GLSL shaders for rendering and image processing effects.
+The implementation should demonstrate clean architecture, responsiveness, and thoughtful handling of real-world scenarios.
+Features
+1. Live Camera Feed
+Display the webcam stream in an application window.
+Rendering should be smooth and continuous, without UI lag or freezing.
+Camera frames should be uploaded to the GPU and rendered as textures.
+2. Camera Controls
+Provide a control panel (or equivalent UI) exposing camera parameters supported by the connected device, such as:
+Brightness
+Contrast
+Exposure
+Gain
+Resolution
+FPS
+These controls should adapt dynamically based on the capabilities of the connected camera rather than being hardcoded.
+3. GLSL-Based Processing
+Implement one or more real-time shader effects applied to the live feed. Examples include:
+Grayscale
+Edge detection
+Blur
+Sharpen
+Color correction
+Sepia
+Adjustable brightness/contrast using shaders
+Users should be able to switch between effects or modify shader parameters while the stream is running.
+4. Snapshot Support
+Capture the current frame from the live stream.
+Save snapshots to disk with appropriate file naming.
+5. Video Recording
+Record the live camera stream to disk.
+Support a common output format such as MP4 or AVI.
+Ensure recording does not interrupt rendering or camera capture.
+6. Concurrency & Responsiveness
+Design the application so that the following components operate independently:
+Camera acquisition
+UI event handling
+OpenGL rendering
+Snapshot saving
+Video encoding/file I/O
+The application should remain fully responsive even during recording, parameter changes, or heavy rendering workloads.
+Use an appropriate threading model and clearly justify the design choices.
+7. Robustness
+Handle failure scenarios gracefully, including:
+Camera disconnection during runtime
+Camera access failures (camera busy, permission issues, etc.)
+Frame read failures
+Dropped frames
+Invalid parameter updates
+The application should recover safely whenever possible without crashing.
+Deliverables
+Share:
+A GitHub repository containing clean, runnable source code.
+A short demo video showing:
+Live camera feed
+Camera parameter adjustments
+GLSL effects in action
+Snapshot functionality
+Video recording
+Handling of a simulated or actual camera disconnection scenario (if possible)
+A README describing:
+Overall architecture
+Threading/concurrency model
+Rendering pipeline
+Shader implementation approach
+Key design decisions and trade-offs
+Evaluation Criteria
+The implementation will be evaluated based on:
+Real-time system design
+Correctness of concurrency and threading
+OpenGL/GLSL integration and rendering pipeline design
+UI responsiveness under load
+Separation of responsibilities between components
+Robustness and recovery handling
+Code quality, maintainability, and documentation
+Performance awareness and efficient resource management
+

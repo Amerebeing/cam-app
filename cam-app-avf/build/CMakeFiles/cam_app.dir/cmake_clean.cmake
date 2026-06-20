@@ -1,0 +1,43 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/cam_app.dir/src/App.cpp.o"
+  "CMakeFiles/cam_app.dir/src/App.cpp.o.d"
+  "CMakeFiles/cam_app.dir/src/Camera/AVCamera.mm.o"
+  "CMakeFiles/cam_app.dir/src/Camera/AVCamera.mm.o.d"
+  "CMakeFiles/cam_app.dir/src/Capture/AVRecorder.mm.o"
+  "CMakeFiles/cam_app.dir/src/Capture/AVRecorder.mm.o.d"
+  "CMakeFiles/cam_app.dir/src/Capture/AVSnapshot.mm.o"
+  "CMakeFiles/cam_app.dir/src/Capture/AVSnapshot.mm.o.d"
+  "CMakeFiles/cam_app.dir/src/Renderer/Effects.cpp.o"
+  "CMakeFiles/cam_app.dir/src/Renderer/Effects.cpp.o.d"
+  "CMakeFiles/cam_app.dir/src/Renderer/Renderer.cpp.o"
+  "CMakeFiles/cam_app.dir/src/Renderer/Renderer.cpp.o.d"
+  "CMakeFiles/cam_app.dir/src/Renderer/Shader.cpp.o"
+  "CMakeFiles/cam_app.dir/src/Renderer/Shader.cpp.o.d"
+  "CMakeFiles/cam_app.dir/src/Renderer/Texture.cpp.o"
+  "CMakeFiles/cam_app.dir/src/Renderer/Texture.cpp.o.d"
+  "CMakeFiles/cam_app.dir/src/UI/UI.cpp.o"
+  "CMakeFiles/cam_app.dir/src/UI/UI.cpp.o.d"
+  "CMakeFiles/cam_app.dir/src/main.cpp.o"
+  "CMakeFiles/cam_app.dir/src/main.cpp.o.d"
+  "CMakeFiles/cam_app.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o"
+  "CMakeFiles/cam_app.dir/third_party/imgui/backends/imgui_impl_glfw.cpp.o.d"
+  "CMakeFiles/cam_app.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o"
+  "CMakeFiles/cam_app.dir/third_party/imgui/backends/imgui_impl_opengl3.cpp.o.d"
+  "CMakeFiles/cam_app.dir/third_party/imgui/imgui.cpp.o"
+  "CMakeFiles/cam_app.dir/third_party/imgui/imgui.cpp.o.d"
+  "CMakeFiles/cam_app.dir/third_party/imgui/imgui_demo.cpp.o"
+  "CMakeFiles/cam_app.dir/third_party/imgui/imgui_demo.cpp.o.d"
+  "CMakeFiles/cam_app.dir/third_party/imgui/imgui_draw.cpp.o"
+  "CMakeFiles/cam_app.dir/third_party/imgui/imgui_draw.cpp.o.d"
+  "CMakeFiles/cam_app.dir/third_party/imgui/imgui_tables.cpp.o"
+  "CMakeFiles/cam_app.dir/third_party/imgui/imgui_tables.cpp.o.d"
+  "CMakeFiles/cam_app.dir/third_party/imgui/imgui_widgets.cpp.o"
+  "CMakeFiles/cam_app.dir/third_party/imgui/imgui_widgets.cpp.o.d"
+  "cam_app.app/Contents/MacOS/cam_app"
+  "cam_app.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX OBJCXX)
+  include(CMakeFiles/cam_app.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()
